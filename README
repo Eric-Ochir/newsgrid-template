@@ -1,9 +1,11 @@
 NewsGrid Portal
+
 Development Cycle: Completed September 2025
 This project is a news site template designed to handle the fast-paced, content-heavy requirements of digital journalism. 
 My goal was to build a system that remains visually organized and easy to navigate, even when managing dozens of articles at once.
 
 Features
+
 Complex Grid System: Utilizes CSS Grid for asymmetrical article layouts, including featured posts that span multiple columns.  
 
 Fully Responsive: Implements a mobile-first approach with dedicated media queries to stack content vertically on smaller screens.  
@@ -15,9 +17,11 @@ Category Tagging: Includes color-coded category labels for Sport, Art, and Techn
 Internal Page Support: Contains fully designed templates for individual news articles and an "About" page.
 
 Tech Stack
+
 HTML5, CSS3, FontAwsome, Google Fonts
 
 Project Structure
+
 index.html: The home page featuring the news grid and showcase area.  
 
 article.html: A detailed template for reading full news stories with meta information.  
