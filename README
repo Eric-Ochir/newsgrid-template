@@ -32,5 +32,16 @@ css/style.css: The core stylesheet containing grid logic and utility classes.
 
 css/mobile.css: Targeted styles for devices under 768px.
 
+How to View Locally
+This is a static frontend project with no external dependencies.
+
+Clone the repository:
+Bash
+git clone https://github.com/Eric-Ochir/newsgrid-template.git
+Run the project:
+Simply open the index.html file in any modern web browser.
+
+Tip: For the best experience, use the Live Server extension in VS Code.
+
 Author
 Erdene-Ochir Ochirgarav 
